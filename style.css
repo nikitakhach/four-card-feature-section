@@ -1,0 +1,169 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  max-width: 100vw;
+}
+
+header {
+  justify-items: center;
+  text-align: center;
+  /* margin: 80px 165px 64px 165px */
+  padding: 80px 32px 64px 32px;
+}
+
+header > h1 {
+  color: #4d4f62;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 275;
+  line-height: normal;
+  letter-spacing: 0.25px;
+  margin-bottom: 3px;
+}
+
+header > h2 {
+  color: #4d4f62;
+  font-size: 36px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.25px;
+  margin-bottom: 13px;
+}
+header > p {
+  color: #4d4f62;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 25px;
+  letter-spacing: 0.104px;
+  opacity: 0.5;
+  width: 540px;
+}
+main {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  align-items: center;
+  gap: 30px;
+}
+
+.box {
+  width: 350px;
+  height: 250px;
+  border-radius: 8px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+.box > h1 {
+  color: #4d4f62;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-top: 32px;
+  margin-left: 32px;
+}
+
+.box > p {
+  color: #4d4f62;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 23px;
+  letter-spacing: 0.09px;
+  opacity: 0.5;
+  margin-top: 6px;
+  margin-left: 32px;
+}
+
+.box > img {
+  width: 64px;
+  height: 64px;
+  position: absolute;
+  right: 32px;
+  bottom: 32px;
+}
+
+.left > div {
+  background: #44d3d2;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 4px;
+}
+
+.top > div {
+  background: #ea5454;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 4px;
+}
+.bottom > div {
+  background: #fcae4a;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 4px;
+}
+
+.right > div {
+  background: #549ef2;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 4px;
+}
+
+.middle > .top {
+  margin-bottom: 30px;
+}
+
+@media (max-width: 375px) {
+  header {
+    flex-direction: column;
+    padding-bottom: 76px;
+  }
+  main {
+    flex-direction: column;
+  }
+
+  .box > img {
+    width: 57px;
+    height: 57px;
+  }
+
+  header > h1 {
+    font-size: 24px;
+    margin-bottom: 0;
+  }
+
+  header > h2 {
+    font-size: 24px;
+  }
+
+  header > p {
+    width: 311px;
+    /* height: 75px; */
+    text-align: center;
+  }
+  .box {
+    width: 311px;
+    height: 222px;
+  }
+  main {
+    gap: 25px;
+  }
+}
